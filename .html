@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code Learning Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    textarea {
+      width: 100%;
+      height: 300px;
+      font-family: monospace;
+      font-size: 16px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      resize: vertical;
+      background-color: #fdfdfd;
+    }
+
+    .buttons {
+      margin-top: 10px;
+      display: flex;
+      gap: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      background-color: #3498db;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+
+    .output-section {
+      margin-top: 20px;
+    }
+
+    .output-section h3 {
+      margin-bottom: 5px;
+    }
+
+    .output-box {
+      background: #ffffff;
+      padding: 10px;
+      border-left: 5px solid #3498db;
+      margin-bottom: 15px;
+      white-space: pre-wrap;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Code Learning Assistant</h1>
+    <p>Learn, Analyze, Debug & Improve Your Code</p>
+  </header>
+
+  <div class="container">
+    <label for="codeInput"><strong>Write your code here:</strong></label>
+    <textarea id="codeInput" placeholder="Type your Python, JavaScript, or C++ code here..."></textarea>
+
+    <div class="buttons">
+      <button onclick="analyzeCode()">Analyze Code</button>
+      <button onclick="showSuggestions()">Get Suggestions</button>
+      <button onclick="generateExercise()">Generate Exercise</button>
+    </div>
+
+    <div class="output-section">
+      <h3>Code Analysis</h3>
+      <div class="output-box" id="analysisOutput">Your code analysis will appear here.</div>
+
+      <h3>Error Detection & Debugging Suggestions</h3>
+      <div class="output-box" id="debugOutput">Detected errors and suggestions will appear here.</div>
+
+      <h3>Generated Exercise</h3>
+      <div class="output-box" id="exerciseOutput">An exercise related to your code will appear here.</div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Code Learning Assistant | Empowering the Next Generation of Developers
+  </footer>
+
+  <script>
+    // Placeholder functions (can connect to backend/AI later)
+    function analyzeCode() {
+      const code = document.getElementById('codeInput').value;
+      document.getElementById('analysisOutput').textContent = 
+        "Analyzing your code...\n\n[Simulated] No syntax errors found.\nVariables declared: x, y, result.";
+    }
+
+    function showSuggestions() {
+      document.getElementById('debugOutput').textContent = 
+        "Suggestion:\n- Check if all variables are initialized.\n- Consider using a loop instead of repeated code blocks.";
+    }
+
+    function generateExercise() {
+      document.getElementById('exerciseOutput').textContent = 
+        "Exercise:\nFix the bug in the following code snippet where a variable is used before initialization.";
+    }
+  </script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code Learning Assistant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      padding: 30px;
+      line-height: 1.6;
+    }
+    .container {
+      background: white;
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    h2 {
+      color: #2980b9;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #888;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Code Learning Assistant</h1>
+
+    <h2>🎯 Goal</h2>
+    <p>To build a programming education platform that helps learners improve their coding skills through:</p>
+    <ul>
+      <li>Error detection</li>
+      <li>Debugging help</li>
+      <li>Auto-generated coding exercises</li>
+      <li>Interactive tutorials</li>
+    </ul>
+
+    <h2>🧠 Tech Scope</h2>
+    <ul>
+      <li>Code Parsing (ASTs, Linters)</li>
+      <li>AI Code Suggestions (OpenAI/Claude APIs)</li>
+      <li>Interactive Web Platform (HTML, CSS, JS)</li>
+      <li>Educational Technology & Analytics</li>
+    </ul>
+
+    <h2>🚀 Key Features</h2>
+    <ul>
+      <li>Live Code Editor (HTML/CSS/JS or Python)</li>
+      <li>AI-Powered Debugging & Feedback</li>
+      <li>Dynamic Exercise Generator</li>
+      <li>Step-by-Step Code Tutorials</li>
+      <li>User Progress Tracking Dashboard</li>
+    </ul>
+
+    <h2>🌍 Impact</h2>
+    <p>This platform has huge potential in schools, colleges, coding bootcamps, and self-learning environments by making programming education more accessible, intelligent, and personalized.</p>
+
+    <h2>👨‍💻 Best For</h2>
+    <p>If you enjoy building tools that help others learn to code, love AI, or are passionate about ed-tech innovation, this is the perfect project for you!</p>
+
+    <div class="footer">
+      Built for AI-THON 2K25 • Team CodeLearners
+    </div>
+  </div>
+</body>
+</html>
